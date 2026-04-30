@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Jewelry Store</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<nav>
+    <a href="home.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="index.html">Login</a>
+</nav>
+
+<h1>💎 Jewelry Store</h1>
+<p>Rings • Necklaces • Bracelets </p>
+</header>
+
+<main>
+<div class="products">
+
+    <section class="card" onclick="openProduct('ring')">
+        <img src="https://www.aureusboutique.com/cdn/shop/articles/DIFFERENT-TYPES-OF-RINGS_1920x.jpg?v=1718716654">
+        <h3>Rings</h3>
+    </section>
+
+    <section class="card" onclick="openProduct('necklace')">
+        <img src="https://www.lovestylize.com/cdn/shop/files/IMG-10copy_1_8e8aaa5b-495c-45d0-a61c-993f834b325c_300x.jpg?v=1718048519">
+        <h3>Necklaces</h3>
+    </section>
+
+    <section class="card" onclick="openProduct('bracelet')">
+        <img src="https://m.media-amazon.com/images/I/41sLfy7wGKL._AC_SX679_.jpg">
+        <h3>Bracelets</h3>
+    </section>
+
+</div>
+</main>
+
+<footer>
+    <p>© 2026 Jewelry Store - All Rights Reserved</p>
+</footer>
+
+<script>
+function openProduct(name){
+    window.location.href = "product.html?item=" + name;
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<nav>
+    <a href="home.html">Home</a>
+    <a href="about.html">About</a>
+</nav>
+</header>
+
+<main>
+<div class="box" id="productBox"></div>
+</main>
+
+<footer>
+    <p>© 2026 Jewelry Store - All Rights Reserved</p>
+</footer>
+
+<script>
+const products = {
+    ring: {
+        name: "Diamond Ring",
+        desc: "Elegant diamond ring 💍 perfect for special occasions.",
+        price: "5,000 EGP"
+    },
+    necklace: {
+        name: "Gold Necklace",
+        desc: "Luxury gold necklace ✨ stylish and modern design.",
+        price: "7,500 EGP"
+    },
+    bracelet: {
+        name: "Silver Bracelet",
+        desc: "Simple and beautiful bracelet 💖 for everyday wear.",
+        price: "3,000 EGP"
+    }
+};
+
+let params = new URLSearchParams(window.location.search);
+let item = params.get("item");
+
+let box = document.getElementById("productBox");
+
+if(products[item]){
+    box.innerHTML = `
+        <h1>${products[item].name}</h1>
+        <p>${products[item].desc}</p>
+        <h3>Price: ${products[item].price}</h3>
+    `;
+} else {
+    box.innerHTML = "<h1>Product not found</h1>";
+}
+</script>
+
+</body>
+</html>

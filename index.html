@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main>
+<div class="box">
+
+    <h1>💎 Login</h1>
+
+    <input type="text" id="username" placeholder="Username" required>
+    <input type="password" id="password" placeholder="Password" required>
+
+    <p id="error">❌ Wrong username or password</p>
+
+    <button onclick="login()">Login</button>
+
+</div>
+</main>
+
+<footer>
+    <p>© 2026 Jewelry Store - All Rights Reserved</p>
+</footer>
+
+<script>
+function login(){
+    let username = document.getElementById("username").value;
+    let password = document.getElementById("password").value;
+
+    if(username === "Nada" && password === "219"){
+        window.location.href = "home.html";
+    } else {
+        document.getElementById("error").style.display = "block";
+    }
+}
+</script>
+
+</body>
+</html>
